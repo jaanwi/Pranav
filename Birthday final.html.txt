@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You ❤️</title>
+  <style>
+    body {
+      background: #fff0f5;
+      font-family: 'Georgia', serif;
+      text-align: center;
+      padding: 40px;
+    }
+    h1 {
+      color: #d6336c;
+    }
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      max-width: 600px;
+      margin: auto;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    }
+    button {
+      background: #d6336c;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #b82b5b;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>Hi Love ❤️</h1>
+    <p>
+      I made this little corner of the internet just for you.<br>
+      Every smile, every laugh, every moment with you means more than I can explain.
+    </p>
+
+    <p>
+      You are my favorite person, my safe place, and my happiest thought.
+    </p>
+
+    <h2>Will you be my Valentine? 💌</h2>
+    <button onclick="alert('YAY 💖 I love you!')">YES</button>
+  </div>
+
+</body>
+</html>
